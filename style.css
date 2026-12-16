@@ -67,3 +67,6 @@ body{background:#000}
 #list li{background:#16181c}.card{background-color:#16181c;border:1px solid #2f3336}
 .card .glass{background:rgba(10,12,15,.72)}
 @media(prefers-reduced-transparency:reduce){.glass,.card .glass{background:#16181c}}
+.card{flex-direction:column;align-items:stretch;justify-content:flex-start;padding:0 14px 14px;overflow:hidden}
+.card::before{content:"";height:240px;flex:none;margin:0 -14px 14px;background-image:inherit;background-size:cover;background-position:center}
+.card{background-size:0 0;background-repeat:no-repeat}.card .glass{flex:1}
