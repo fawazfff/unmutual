@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Unmutual: who doesn't follow you back on X</title>
+<meta name="description" content="Compare your X archive and list the accounts that don't follow you back. Runs in your browser.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<nav class="glass">
+  <a href="#top" class="logo">unmutual</a>
+  <a href="#guide">Get your archive</a>
+  <a href="#tool" class="btn dark">Check</a>
+</nav>
+
+<header id="top" class="hero">
+  <div class="bg" id="bg"></div>
+  <div class="hero-in">
+    <h1>Who isn't following <em>you back?</em></h1>
+    <p>Give Unmutual your X archive. It lists every account you follow that doesn't follow you. No login, and your files stay on your device.</p>
+    <a href="#tool" class="btn dark big">Check my follows</a>
+  </div>
+  <div class="steps" aria-hidden="true">
+    <div class="glass step"><b>1</b>Download your archive</div>
+    <div class="glass step"><b>2</b>Drop it in</div>
+    <div class="glass step"><b>3</b>Open each profile</div>
+  </div>
+</header>
+
+<main>
+<section id="tool" class="reveal">
+  <h2>Drop your <em>archive</em></h2>
+  <label class="drop glass" id="drop">
+    <input type="file" id="file" multiple accept=".zip,.js">
+    <strong>Choose a file</strong>
+    <span>The .zip from X, or follower.js and following.js together</span>
+  </label>
+  <p id="msg" role="status"></p>
+
+  <div id="results" hidden>
+    <div class="stats">
+      <div class="glass"><b id="s-following">0</b>you follow</div>
+      <div class="glass"><b id="s-followers">0</b>follow you</div>
+      <div class="glass hot"><b id="s-rows">0</b>don't follow back</div>
+    </div>
+
+    <div class="glass review" id="review">
+      <small id="r-count"></small>
+      <h3 id="r-name"></h3>
+      <div class="bar"><i id="r-bar"></i></div>
+      <div class="actions">
+        <a class="btn dark big" id="r-open" target="_blank" rel="noopener">Open profile</a>
+        <button class="btn" id="r-done">Done, next</button>
+        <button class="btn" id="r-skip">Skip</button>
+      </div>
+    </div>
+
+    <div class="tools">
+      <input type="search" id="q" placeholder="Search account ID" aria-label="Search account ID">
+      <label><input type="checkbox" id="hide"> Hide done</label>
+      <button class="btn" id="csv">Download CSV</button>
+    </div>
+    <ul id="list"></ul>
+    <button class="btn" id="more">Show more</button>
+  </div>
+</section>
+
+<section id="guide">
+  <h2 class="reveal">Get your <em>archive</em></h2>
+  <ol class="cards">
+    <li class="card reveal photo p1"><div class="glass"><h3>Ask X for it</h3><p>Open Settings, then Your account, then Download an archive of your data.</p></div></li>
+    <li class="card reveal photo p2"><div class="glass"><h3>Wait</h3><p>X can take a day or more. You'll get a notice when the zip is ready.</p></div></li>
+    <li class="card reveal photo p3"><div class="glass"><h3>Come back</h3><p>Choose the zip above. The list appears on this page.</p></div></li>
+  </ol>
+</section>
+
+<section class="reveal faq">
+  <h2>Questions</h2>
+  <details class="glass"><summary>Why do I see numbers and not @usernames?</summary><p>The archive stores each account as an ID and a link. Tap Open profile to see who it is.</p></details>
+  <details class="glass"><summary>Can it unfollow everyone at once?</summary><p>No. X's rules ban automated unfollowing and can suspend accounts for it. Review mode puts one profile after another so you can do it by hand quickly.</p></details>
+  <details class="glass"><summary>Is my data uploaded?</summary><p>No. The page reads the files in your browser. Your ticks are saved in this browser only.</p></details>
+  <details class="glass"><summary>Is the list up to date?</summary><p>It shows the day you asked for the archive. Request a new one to check again.</p></details>
+</section>
+</main>
+
+<footer>
+  Photos on Unsplash by
+  <a href="https://unsplash.com/photos/green-hill-under-a-blue-sky-with-clouds-yOkNxeFoh-s">Adrien Olichon</a>,
+  <a href="https://unsplash.com/photos/grassy-field-under-a-bright-blue-sky-with-clouds-0hSIN3owlPo">Christie Greene</a> and
+  <a href="https://unsplash.com/photos/yellow-petaled-flowers-on-green-hilltop-during-daytime-zqB_CKAjUNc">Adrian Jakob</a>.
+  Not affiliated with X.
+</footer>
+<script src="core.js"></script>
+<script src="app.js"></script>
+</body></html>
