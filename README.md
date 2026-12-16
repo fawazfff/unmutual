@@ -13,4 +13,4 @@ See which accounts you follow on X that don't follow you back. It runs in your b
 - The list is only as new as your archive.
 
 ## Photos
-From Unsplash, under the Unsplash License: Mohamed Nohassi, Raphael Rychetsky, Caroline Badran.
+From Unsplash, under the Unsplash License: BoliviaInteligente and Julian.
